@@ -48,3 +48,5 @@ It does **not** formalize the full real-algebraic-geometry classification theore
 elan run leanprover/lean4:v4.37.1 lean -DautoImplicit=false Hilbert17QuadMultipliers.lean
 shasum -a 256 -c SHA256SUMS.txt
 ```
+
+Support independent formalization work (one-time or monthly): https://github.com/sponsors/staccDOTsol
