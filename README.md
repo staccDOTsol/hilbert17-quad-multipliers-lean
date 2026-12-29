@@ -1,3 +1,5 @@
+> Support independent formalization work (one-time or monthly): https://github.com/sponsors/staccDOTsol
+
 # hilbert17-quad-multipliers-lean
 
 Standalone, zero-import Lean `4.37.1` formalization of exact algebraic sum-of-squares (SOS) certificates, vanishing-space structure, and discriminant-clearing identities from **arXiv:2612.43148** (Nicholas Coleman and Dmitrii V. Pasechnik, *"The cases of Hilbert 17th Problem where a quadratic multiplier suffices"*, December 26, 2026).
@@ -48,5 +50,3 @@ It does **not** formalize the full real-algebraic-geometry classification theore
 elan run leanprover/lean4:v4.37.1 lean -DautoImplicit=false Hilbert17QuadMultipliers.lean
 shasum -a 256 -c SHA256SUMS.txt
 ```
-
-Support independent formalization work (one-time or monthly): https://github.com/sponsors/staccDOTsol
